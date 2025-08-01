@@ -1,0 +1,68 @@
+/* Umumiy sozlamalar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fbe9d0;
+    border: 15px solid #8b2c2c; /* Qizil ramka */
+}
+
+/* Header */
+header {
+    background-color: aqua;
+    text-align: center;
+    padding: 10px 0;
+}
+
+header h1 {
+    margin: 0;
+    color: #000;
+}
+
+/* Kartalar joylashuvi */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+    width: 300px; /* Chap tomonda bo‘lishi uchun */
+}
+
+/* Har bir karta */
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+/* Rasmlar aniq kichik bo‘lishi uchun */
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #444;
+}
